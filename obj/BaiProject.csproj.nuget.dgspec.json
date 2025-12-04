@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Dmitriy\\dev\\RiderProjects\\BaiProject\\BaiProject.csproj": {}
+    "C:\\dev\\git\\BaiProject\\BaiProject.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Dmitriy\\dev\\RiderProjects\\BaiProject\\BaiProject.csproj": {
+    "C:\\dev\\git\\BaiProject\\BaiProject.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Dmitriy\\dev\\RiderProjects\\BaiProject\\BaiProject.csproj",
+        "projectUniqueName": "C:\\dev\\git\\BaiProject\\BaiProject.csproj",
         "projectName": "BaiProject",
-        "projectPath": "C:\\Users\\Dmitriy\\dev\\RiderProjects\\BaiProject\\BaiProject.csproj",
+        "projectPath": "C:\\dev\\git\\BaiProject\\BaiProject.csproj",
         "packagesPath": "C:\\Users\\Dmitriy\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Dmitriy\\dev\\RiderProjects\\BaiProject\\obj\\",
+        "outputPath": "C:\\dev\\git\\BaiProject\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

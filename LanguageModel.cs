@@ -10,8 +10,7 @@ namespace BaiProject;
 
 public class LanguageModel
 {
-    private const string OpenApiKey =
-        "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";
+    private readonly string _openApiKey = GptModelBase.OpenApiKey;
 
     private const string GptModel = "gpt-realtime-mini";
 
@@ -25,7 +24,7 @@ public class LanguageModel
     {
         var uri = new Uri($"wss://api.openai.com/v1/realtime?model={GptModel}");
         _ws = new ClientWebSocket();
-        _ws.Options.SetRequestHeader("Authorization", $"Bearer {OpenApiKey}");
+        _ws.Options.SetRequestHeader("Authorization", $"Bearer {_openApiKey}");
 
         Console.WriteLine("Connecting...");
         await _ws.ConnectAsync(uri, CancellationToken.None);

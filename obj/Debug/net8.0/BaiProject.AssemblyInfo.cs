@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BaiProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+09f7ef26e4d845570b574e890d39ae8b201cacf6")]
 [assembly: System.Reflection.AssemblyProductAttribute("BaiProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BaiProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

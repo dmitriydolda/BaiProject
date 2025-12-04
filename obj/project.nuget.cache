@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "dxmcq850xxA=",
+  "dgSpecHash": "67ro4iFWRbg=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Dmitriy\\dev\\RiderProjects\\BaiProject\\BaiProject.csproj",
+  "projectFilePath": "C:\\dev\\git\\BaiProject\\BaiProject.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Dmitriy\\.nuget\\packages\\azure.core\\1.49.0\\azure.core.1.49.0.nupkg.sha512",
     "C:\\Users\\Dmitriy\\.nuget\\packages\\google.protobuf\\3.33.1\\google.protobuf.3.33.1.nupkg.sha512",

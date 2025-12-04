@@ -7,18 +7,17 @@ namespace BaiProject
 {
     class RealtimeTranscriber
     {
-        private const string ApiKey =
-            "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";
+        private readonly string _openApiKey = GptModelBase.OpenApiKey;
 
         private const string Endpoint = "wss://api.openai.com/v1/realtime?intent=transcription";
         private static ClientWebSocket? _ws = new();
-        
+
         public event Action<string>? OnTranscriptReceived;
 
         public async Task StartTranscribing()
         {
             // Setup WebSocket
-            _ws.Options.SetRequestHeader("Authorization", "Bearer " + ApiKey);
+            _ws.Options.SetRequestHeader("Authorization", "Bearer " + _openApiKey);
             _ws.Options.SetRequestHeader("OpenAI-Beta", "realtime=v1");
             await _ws.ConnectAsync(new Uri(Endpoint), CancellationToken.None);
             Console.WriteLine("✅ Connected to OpenAI Realtime API");

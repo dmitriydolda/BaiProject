@@ -5,7 +5,7 @@ namespace BaiProject;
 
 public class GptModelBase
 {
-    public static string? OpenApiKey { get; } = Environment.GetEnvironmentVariable("OPENAPI_KEY");
+    public static string OpenApiKey { get; } = Environment.GetEnvironmentVariable("OPENAPI_KEY") ?? "";
 
     public async Task<string> prompt(string prompt)
     {
